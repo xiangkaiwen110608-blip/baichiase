@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b0f19;
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+/* Thanh menu */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(11, 15, 25, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #00f2fe;
+}
+
+.navbar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 24px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #00f2fe;
+}
+
+/* Phần Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px 50px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.highlight {
+  color: #00f2fe;
+  text-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+}
+
+/* Khung Terminal */
+.terminal {
+  max-width: 600px;
+  margin: 40px auto 0;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  text-align: left;
+  font-family: 'Fira Code', monospace;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-header {
+  background: #1e293b;
+  padding: 10px 15px;
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.red { background: #ef4444; }
+.yellow { background: #eab308; }
+.green { background: #22c55e; }
+.title { font-size: 0.85rem; color: #94a3b8; margin-left: 8px; }
+
+.terminal-body {
+  padding: 20px;
+  font-size: 0.95rem;
+}
+
+.success { color: #22c55e; margin-top: 6px; }
+
+/* Lưới thẻ nội dung */
+.container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 1.8rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1e293b;
+  padding: 28px;
+  border-radius: 12px;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #00f2fe;
+  box-shadow: 0 8px 25px rgba(0, 242, 254, 0.15);
+}
+
+.card h3 {
+  color: #00f2fe;
+  font-family: 'Fira Code', monospace;
+  margin-bottom: 12px;
+}
+
+/* Hộp công cụ */
+.tool-box {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #111827;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #1e293b;
+  text-align: center;
+}
+
+.tool-box input {
+  width: 100%;
+  padding: 12px;
+  background: #0b0f19;
+  border: 1px solid #334155;
+  color: #fff;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.tool-box button {
+  background: #00f2fe;
+  color: #0b0f19;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#result-text {
+  margin-top: 16px;
+  font-family: 'Fira Code', monospace;
+  color: #22c55e;
+  word-break: break-all;
+}

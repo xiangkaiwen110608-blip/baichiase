@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám Phá Công Nghệ Thông Tin</title>
+  <!-- Dùng font chữ lập trình từ Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Thanh điều hướng -->
+  <header class="navbar">
+    <div class="logo">&lt;TechHub /&gt;</div>
+    <nav>
+      <a href="#linh-vuc">Lĩnh vực</a>
+      <a href="#tuong-tac">Thử nghiệm</a>
+    </nav>
+  </header>
+
+  <!-- Phần mở đầu -->
+  <section class="hero">
+    <h1>Tương Lai Của <span class="highlight">Công Nghệ Thông Tin</span></h1>
+    <p>Nơi hội tụ kiến thức về AI, An ninh mạng và Phát triển phần mềm.</p>
+    
+    <!-- Khung Terminal trang trí -->
+    <div class="terminal">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="title">bash — system_info</span>
+      </div>
+      <div class="terminal-body" id="terminal-output">
+        <p>$ khởi động hệ thống...</p>
+        <p class="success">&gt; Trạng thái: Sẵn sàng khám phá!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Danh sách lĩnh vực -->
+  <section id="linh-vuc" class="container">
+    <h2>Các Lĩnh Vực Trọng Tâm</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>01. Trí Tuệ Nhân Tạo</h3>
+        <p>Học máy, xử lý ngôn ngữ tự nhiên và thị giác máy tính.</p>
+      </div>
+      <div class="card">
+        <h3>02. An Ninh Mạng</h3>
+        <p>Bảo vệ dữ liệu, mã hóa thông tin và phòng chống tấn công.</p>
+      </div>
+      <div class="card">
+        <h3>03. Phát Triển Web</h3>
+        <p>Xây dựng ứng dụng hiện đại từ giao diện đến hệ thống máy chủ.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Khu vực tương tác -->
+  <section id="tuong-tac" class="container">
+    <h2>Công Cụ Mã Hóa Nhanh (Base64)</h2>
+    <div class="tool-box">
+      <input type="text" id="input-text" placeholder="Nhập nội dung cần mã hóa...">
+      <button onclick="encodeText()">Mã hóa ngay</button>
+      <p id="result-text">Kết quả sẽ hiện ở đây...</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
